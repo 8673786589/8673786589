@@ -1,33 +1,30 @@
-# Hi, I'm Vinay Konda Reddy Goluguri 👋
+<img src="header.svg" alt="Every symptom has a root. I build software that finds it." width="100%"/>
 
-**AI & Data Science graduate (2026)** · Full-stack developer who builds systems that explain their decisions.
+### Vinay Konda Reddy Goluguri
 
-- 🛡️ Built **[NIORYX](https://github.com/8673786589/NIORYX)**, an explainable fraud detection platform ([live demo](https://nioryx.onrender.com))
-- 🔭 Building **Praskanda**, a read-only root-cause analysis tool for web apps (Java · Spring Boot · React), in progress
-- 🌱 Learning: Java, Spring Boot, data structures & algorithms, system design
-- 💼 Open to **SDE** and **AI Engineer** roles in Bengaluru, Hyderabad and Chennai
-- 📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/vinay-konda-reddy-goluguri-b9250131b)
+AI & Data Science graduate (2026) and full-stack engineer. I build systems that **explain their decisions**: fraud scores you can audit, and root causes you can trace back to evidence.
 
-## Featured project: NIORYX
+<a href="https://nioryx.onrender.com"><img alt="NIORYX" src="https://img.shields.io/badge/NIORYX-live%20demo-d6aa5c?style=flat-square&labelColor=0b0f19"/></a> <a href="https://www.linkedin.com/in/vinay-konda-reddy-goluguri-b9250131b"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-connect-d6aa5c?style=flat-square&labelColor=0b0f19&logo=linkedin&logoColor=d6aa5c"/></a> <img alt="Open to" src="https://img.shields.io/badge/Open%20to-SDE%20%C2%B7%20AI%20Engineer%20roles-d6aa5c?style=flat-square&labelColor=0b0f19"/>
 
-Scores financial transactions for fraud risk (0–100) and explains **why** each one was flagged.
+---
 
-- Rule-based risk engine that compares each transaction with the user's own 30-day behaviour (median-based baseline)
-- REST API with FastAPI, PostgreSQL with Alembic migrations, React + TypeScript frontend
-- JWT sessions with revocation, Argon2 password hashing, Google sign-in, login rate limiting
-- 169 automated tests with pytest
-- Analysed all 6.36M PaySim transactions: 97.5% of fraud was a transfer that emptied the sender's account
+### Selected work
 
-## Tech stack
+**[NIORYX](https://github.com/8673786589/NIORYX)** &nbsp;·&nbsp; explainable fraud detection &nbsp;·&nbsp; [live](https://nioryx.onrender.com)<br>
+Scores every transaction from 0 to 100 against the customer's own 30-day baseline, and shows *why* it was flagged.<br>
+`FastAPI` `React + TypeScript` `PostgreSQL` `169 automated tests` `JWT + Argon2` `6.36M PaySim transactions analysed`
 
-| Area | Tools |
-|---|---|
-| Languages | Python · TypeScript · JavaScript · SQL · Java (learning) |
-| Backend | FastAPI · SQLAlchemy · Alembic · Spring Boot (learning) |
-| Frontend | React · Vite · Tailwind CSS · d3 |
-| Data | PostgreSQL · pandas |
-| Tools | Git · GitHub · Render · pytest |
+**PRASKANDA** &nbsp;·&nbsp; root-cause intelligence &nbsp;·&nbsp; *in progress*<br>
+Loads a site the way a real browser does, through an SSRF-safe scanner, and turns every request into findings with evidence, labelled observed or inferred. Its first real scans found slow APIs and repeated calls in NIORYX.<br>
+`Java 21` `Spring Boot` `Playwright` `PostgreSQL` `React` `Docker Compose` `GitHub Actions`
 
-## Beyond code
+---
 
-Toastmasters leader: President of SRKR Toastmasters Club (2025) and Assistant Area Director (2025–26).
+### Toolkit
+
+<img alt="Python" src="https://img.shields.io/badge/Python-0b0f19?style=flat-square&logo=python&logoColor=d6aa5c"/> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-0b0f19?style=flat-square&logo=fastapi&logoColor=d6aa5c"/> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-0b0f19?style=flat-square&logo=typescript&logoColor=d6aa5c"/> <img alt="React" src="https://img.shields.io/badge/React-0b0f19?style=flat-square&logo=react&logoColor=d6aa5c"/> <img alt="Java" src="https://img.shields.io/badge/Java-0b0f19?style=flat-square&logo=openjdk&logoColor=d6aa5c"/> <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-0b0f19?style=flat-square&logo=springboot&logoColor=d6aa5c"/> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-0b0f19?style=flat-square&logo=postgresql&logoColor=d6aa5c"/> <img alt="Docker" src="https://img.shields.io/badge/Docker-0b0f19?style=flat-square&logo=docker&logoColor=d6aa5c"/> <img alt="Playwright" src="https://img.shields.io/badge/Playwright-0b0f19?style=flat-square&logo=playwright&logoColor=d6aa5c"/> <img alt="Git" src="https://img.shields.io/badge/Git-0b0f19?style=flat-square&logo=git&logoColor=d6aa5c"/>
+
+### Beyond code
+
+Toastmasters leader: President of SRKR Toastmasters Club (2025) and Assistant Area Director, District 126 (2025–26).<br>
+Currently sharpening: data structures & algorithms, system design.
