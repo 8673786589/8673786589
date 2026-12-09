@@ -1,10 +1,8 @@
-<img src="header.svg" alt="Every symptom has a root. I build software that finds it." width="100%"/>
-
-### Vinay Konda Reddy Goluguri
+<img src="header.svg" alt="Vinay Konda Reddy Goluguri, software engineer. Selected work: NIORYX and PRASKANDA." width="100%"/>
 
 AI & Data Science graduate (2026) and full-stack engineer. I build systems that **explain their decisions**: fraud scores you can audit, and root causes you can trace back to evidence.
 
-<a href="https://nioryx.onrender.com"><img alt="NIORYX" src="https://img.shields.io/badge/NIORYX-live%20demo-d6aa5c?style=flat-square&labelColor=0b0f19"/></a> <a href="https://www.linkedin.com/in/vinay-konda-reddy-goluguri-b9250131b"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-connect-d6aa5c?style=flat-square&labelColor=0b0f19&logo=linkedin&logoColor=d6aa5c"/></a> <img alt="Open to" src="https://img.shields.io/badge/Open%20to-SDE%20%C2%B7%20AI%20Engineer%20roles-d6aa5c?style=flat-square&labelColor=0b0f19"/>
+[NIORYX live demo](https://nioryx.onrender.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/vinay-konda-reddy-goluguri-b9250131b) &nbsp;·&nbsp; Open to SDE and AI Engineer roles
 
 ---
 
@@ -22,7 +20,7 @@ Loads a site the way a real browser does, through an SSRF-safe scanner, and turn
 
 ### Toolkit
 
-<img alt="Python" src="https://img.shields.io/badge/Python-0b0f19?style=flat-square&logo=python&logoColor=d6aa5c"/> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-0b0f19?style=flat-square&logo=fastapi&logoColor=d6aa5c"/> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-0b0f19?style=flat-square&logo=typescript&logoColor=d6aa5c"/> <img alt="React" src="https://img.shields.io/badge/React-0b0f19?style=flat-square&logo=react&logoColor=d6aa5c"/> <img alt="Java" src="https://img.shields.io/badge/Java-0b0f19?style=flat-square&logo=openjdk&logoColor=d6aa5c"/> <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-0b0f19?style=flat-square&logo=springboot&logoColor=d6aa5c"/> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-0b0f19?style=flat-square&logo=postgresql&logoColor=d6aa5c"/> <img alt="Docker" src="https://img.shields.io/badge/Docker-0b0f19?style=flat-square&logo=docker&logoColor=d6aa5c"/> <img alt="Playwright" src="https://img.shields.io/badge/Playwright-0b0f19?style=flat-square&logo=playwright&logoColor=d6aa5c"/> <img alt="Git" src="https://img.shields.io/badge/Git-0b0f19?style=flat-square&logo=git&logoColor=d6aa5c"/>
+Python · FastAPI · TypeScript · React · Java · Spring Boot · PostgreSQL · Docker · Playwright · Git
 
 ### Beyond code
 
